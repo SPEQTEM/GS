@@ -1,7 +1,6 @@
 # Phase Retrieval — Reconstruction Methods
 
-This folder contains iterative phase-retrieval code extracted from the notebook
-`Experimental data analysis-Clean.ipynb`. The four reconstruction methods and all
+This folder contains iterative phase-retrieval code. The four reconstruction methods and all
 the helper functions they need are collected in [`reconstruction_methods.py`](reconstruction_methods.py).
 
 ## Dependencies
